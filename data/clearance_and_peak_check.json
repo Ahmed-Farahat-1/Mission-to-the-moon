@@ -1,0 +1,12 @@
+{
+  "samples": 37906,
+  "refined_intervals": 8641,
+  "minimum_earth_sphere_clearance_bound_km": 109.66249997000031,
+  "minimum_moon_sphere_clearance_bound_km": 2.2802845919999952,
+  "max_recorded_speed_km_s": 11.4763475131,
+  "speed_allowance_km_s": 12,
+  "acceleration_allowance_km_s2": 0.012,
+  "refined_peak_e": 0.004970788252318872,
+  "peak_epoch_s": 618913.547,
+  "refined_peak_samples": 3905
+}

@@ -1,0 +1,57 @@
+stk.v.12.0
+BEGIN BPlaneMgrGfx
+    BEGIN BPlaneGfx
+        Name		 LunarArrival
+        ShowRectGrid		 Yes
+        ShowCircGrid		 No
+        GridSpacing		 1000000
+        BEGIN BPlane
+            Show		 Yes
+            ShowLabel		 No
+            Color		 #a6a6a6
+            Scale		 4
+        END
+        BEGIN BVector
+            Show		 Yes
+            ShowLabel		 No
+            Color		 #dd3636
+            Scale		 1
+        END
+        BEGIN TVector
+            Show		 Yes
+            ShowLabel		 No
+            Color		 #a6a6a6
+            Scale		 5
+        END
+        BEGIN RVector
+            Show		 Yes
+            ShowLabel		 No
+            Color		 #a6a6a6
+            Scale		 5
+        END
+        BEGIN Theta
+            Show		 No
+            ShowLabel		 Yes
+            Color		 #ff0000
+            Scale		 5
+        END
+        BEGIN Asymptote
+            Show		 No
+            ShowLabel		 Yes
+            Color		 #ffffff
+            Scale		 100
+        END
+        BEGIN SVector
+            Show		 No
+            ShowLabel		 Yes
+            Color		 #ffffff
+            Scale		 15
+        END
+        BEGIN ReferenceVector
+            Show		 No
+            ShowLabel		 Yes
+            Color		 #e2e2e2
+            Scale		 15
+        END
+    END
+END BPlaneMgrGfx

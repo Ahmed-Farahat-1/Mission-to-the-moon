@@ -1,0 +1,11 @@
+{
+  "MCS_code": 0,
+  "segments": 7,
+  "max_epoch_difference_s": 0.0,
+  "max_position_difference_km": 3.083912360332053e-06,
+  "max_velocity_difference_km_s": 2.7579701625075158e-09,
+  "graphics_windows": 3,
+  "bplane_template": "LunarArrival",
+  "bplane_instance_definition": "LunarArrival",
+  "relocated_earth_texture": true
+}

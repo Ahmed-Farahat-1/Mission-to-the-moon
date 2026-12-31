@@ -1,0 +1,15 @@
+parameter,unit,value
+Earth GM,km3/s2,398600.4418
+Parking radius,km,6578.137
+Reference lunar distance,km,384400.0
+Transfer semimajor axis,km,195489.0685
+Transfer eccentricity,1,0.9663503588692992
+Perigee radius,km,6578.137
+Apogee radius,km,384400.0
+Specific energy,km2/s2,-1.0194954757789947
+Circular speed,km/s,7.784261748565626
+Parking period,s,5309.6433652979895
+Transfer perigee speed,km/s,10.915606762283348
+TLI impulse,km/s,3.1313450137177217
+Transfer duration,day,4.977954906527686
+Departure phase angle,deg,114.71984868197626

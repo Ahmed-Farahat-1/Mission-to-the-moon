@@ -1,0 +1,635 @@
+Astrogator Log File; DriverMCS: Mission_Control_Sequence
+-------------------------------------------------------------
+
+
+----------------------------------------------
+Begin targeter profile Lunar_Targeting.Differential_Corrector
+
+Initial control parameters:
+
+Unscaled Controls:
+Name                                                             Current Value         Last Update     Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN             0.000000000000 deg  0.000000000000 deg   0.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5309.640000000000 sec  0.000000000000 sec   0.000000000000 sec
+
+
+Homotopy step   1 of   1
+
+Intermediate Goals Desired:
+Lunar_Approach : Delta_Declination  0.000000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.000000000000 deg
+
+
+
+---Running one step of the differential corrector...
+
+-------------------------------------------------------------
+Iteration =   1
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination -12.586370060502 deg  0.000000000000 deg -12.586370060502 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -39.893062548475 deg  0.000000000000 deg -39.893062548475 deg  0.100000000000 deg
+
+
+
+Performing one Newton-Raphson Step...
+
+Perturbation evaluation +1
+Controls:
+Name                                                                     Value        Perturbation     Scaled Perturbation
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN             0.100000000000 deg  0.100000000000 deg      0.001745329252
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5309.640000000000 sec  0.000000000000 sec      0.000000000000
+
+Constraints:
+Name                                          Value              Change           Scaled Change
+Lunar_Approach : Delta_Declination -12.600755769641 deg -0.014385709139 deg  -0.000251077989715
+Lunar_Approach : Delta_Right_Asc   -39.981079077856 deg -0.088016529380 deg   -0.00153617823387
+
+
+Perturbation evaluation +2
+Controls:
+Name                                                                     Value         Perturbation     Scaled Perturbation
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN             0.000000000000 deg   0.000000000000 deg      0.000000000000
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5319.640000000000 sec  10.000000000000 sec      0.001883366857
+
+Constraints:
+Name                                          Value              Change           Scaled Change
+Lunar_Approach : Delta_Declination -12.629230226295 deg -0.042860165793 deg  -0.000748051011045
+Lunar_Approach : Delta_Right_Asc   -40.545055811185 deg -0.651993262710 deg    -0.0113794291351
+
+
+Partial derivative matrix (scaled) :
+
+      -0.143857091393      -0.880165293805
+      -0.397188157028       -6.04206721129
+
+Newton Step Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -2.022186844623 -115.862771583752 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.179341498556  952.238794394044 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.174532925199 -10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.015478785472  82.186778494739 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update     Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -10.000000000000 deg -10.000000000000 deg -10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5391.826778494740 sec  82.186778494739 sec  82.186778494739 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination -10.870942213360 deg  0.000000000000 deg -10.870942213360 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -36.791158494817 deg  0.000000000000 deg -36.791158494817 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   2
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination -10.870942213360 deg  0.000000000000 deg -10.870942213360 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -36.791158494817 deg  0.000000000000 deg -36.791158494817 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      -0.206277217001      -0.846308956529
+      -0.391652309094       -6.04506982516
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.978112413494  -56.041713182578 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.030712373892  163.071648913372 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.174532925199 -10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.005480270347  29.098262642704 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -20.000000000000 deg -10.000000000000 deg  -20.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5420.925041137443 sec  29.098262642704 sec  111.285041137443 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  -7.060909368148 deg  0.000000000000 deg  -7.060909368148 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -31.026002017773 deg  0.000000000000 deg -31.026002017773 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   3
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  -7.060909368148 deg  0.000000000000 deg  -7.060909368148 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -31.026002017773 deg  0.000000000000 deg -31.026002017773 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      -0.393116812424      -0.766407418578
+       -0.38578561378       -6.04757870438
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.257657530547  -14.762689060082 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.056888097352 -302.055317222866 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.174532925199  -10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.038535050844 -204.607247360931 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value           Last Update     Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -30.000000000000 deg  -10.000000000000 deg -30.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5216.317793776513 sec -204.607247360931 sec -93.322206223488 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  11.313505632958 deg  0.000000000000 deg  11.313505632958 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc     1.028777137482 deg  0.000000000000 deg   1.028777137482 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   4
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  11.313505632958 deg  0.000000000000 deg  11.313505632958 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc     1.028777137482 deg  0.000000000000 deg   1.028777137482 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       -1.68908800495       -1.81892728925
+      -0.671922546044       -6.27996412211
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.130839993978    7.496579446446 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.035037284127 -186.035365291638 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.130839993978    7.496579446446 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.035037284127 -186.035365291638 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value           Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -22.503420553554 deg    7.496579446446 deg  -22.503420553554 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5030.282428484875 sec -186.035365291638 sec -279.357571515126 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  13.746740945364 deg  0.000000000000 deg  13.746740945364 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    12.940210636260 deg  0.000000000000 deg  12.940210636260 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   5
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  13.746740945364 deg  0.000000000000 deg  13.746740945364 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    12.940210636260 deg  0.000000000000 deg  12.940210636260 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      0.0219486358841      -0.208278290574
+       -1.13011636824       -6.71127541218
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -3.540727290469 -202.868730150679 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.143535445916  762.121545054001 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.174532925199 -10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.007075286852  37.567226082006 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -32.503420553554 deg -10.000000000000 deg  -32.503420553554 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5067.849654566880 sec  37.567226082006 sec -241.790345433120 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  20.534981950559 deg  0.000000000000 deg  20.534981950559 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    15.921991101699 deg  0.000000000000 deg  15.921991101699 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   6
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  20.534981950559 deg  0.000000000000 deg  20.534981950559 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    15.921991101699 deg  0.000000000000 deg  15.921991101699 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      -0.723412320197      -0.569648601954
+       -1.09990062203       -6.69662603522
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.496563674463  28.451002806261 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.000743006212  -3.945095501580 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.174532925199  10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.000261152908  -1.386627926068 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -22.503420553554 deg  10.000000000000 deg  -22.503420553554 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5066.463026640813 sec  -1.386627926068 sec -243.176973359187 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  11.850970772715 deg  0.000000000000 deg  11.850970772715 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc     9.482677366555 deg  0.000000000000 deg   9.482677366555 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   7
+Unscaled Intermediate Constraints:
+Name                                  Current Value             Desired           Difference           Tolerance
+Lunar_Approach : Delta_Declination  11.850970772715 deg  0.000000000000 deg  11.850970772715 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc     9.482677366555 deg  0.000000000000 deg   9.482677366555 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      -0.870046566323      -0.653951319138
+        -1.0996812138       -6.69649989341
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.235571140547  13.497232128406 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.001710129773   9.080173445284 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.174532925199  10.000000000000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.001267022569   6.727433713001 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -12.503420553554 deg  10.000000000000 deg  -12.503420553554 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5073.190460353814 sec   6.727433713001 sec -236.449539646186 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.859727213938 deg  0.000000000000 deg -0.859727213938 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -6.001110452154 deg  0.000000000000 deg -6.001110452154 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   8
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.859727213938 deg  0.000000000000 deg -0.859727213938 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -6.001110452154 deg  0.000000000000 deg -6.001110452154 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       -1.26306594558       -1.49972093786
+       -1.10253433978       -6.70263976182
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.002187914800   0.125358284000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.016116097783 -85.570677429874 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.002187914800   0.125358284000 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.016116097783 -85.570677429874 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -12.378062269553 deg   0.125358284000 deg  -12.378062269553 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  4987.619782923941 sec -85.570677429874 sec -322.020217076060 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination  4.918248029620 deg  0.000000000000 deg  4.918248029620 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    6.336861717451 deg  0.000000000000 deg  6.336861717451 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =   9
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination  4.918248029620 deg  0.000000000000 deg  4.918248029620 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    6.336861717451 deg  0.000000000000 deg  6.336861717451 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+      -0.553051891885      -0.584911264041
+       -6.33247104205       -13.4410932667
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.121568534046   6.965363922412 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.002938175899  15.600656282054 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.121568534046   6.965363922412 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.002938175899  15.600656282054 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN            -5.412698347142 deg   6.965363922412 deg   -5.412698347142 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5003.220439205995 sec  15.600656282054 sec -306.419560794006 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -4.452769377418 deg  0.000000000000 deg -4.452769377418 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -7.769791072013 deg  0.000000000000 deg -7.769791072013 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =  10
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -4.452769377418 deg  0.000000000000 deg -4.452769377418 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -7.769791072013 deg  0.000000000000 deg -7.769791072013 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       -1.19195172929       -1.69974965601
+       -6.34791253864       -13.4680376675
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.035308927055  -2.023052499376 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.005612703324 -29.801434076933 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.035308927055  -2.023052499376 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.005612703324 -29.801434076933 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN            -7.435750846518 deg  -2.023052499376 deg   -7.435750846518 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  4973.419005129062 sec -29.801434076933 sec -336.220994870938 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.228075226092 deg  0.000000000000 deg -0.228075226092 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.497845140495 deg  0.000000000000 deg  0.497845140495 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =  11
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.228075226092 deg  0.000000000000 deg -0.228075226092 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.497845140495 deg  0.000000000000 deg  0.497845140495 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       -1.08199205286       -1.93977086084
+       -6.33043336006       -13.5061914129
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.046601927635  -2.670093770639 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.007336346356  38.953358064121 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN         -0.046601927635  -2.670093770639 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  0.007336346356  38.953358064121 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN           -10.105844617157 deg  -2.670093770639 deg  -10.105844617157 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  5012.372363193183 sec  38.953358064121 sec -297.267636806817 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination  0.353089954151 deg  0.000000000000 deg  0.353089954151 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -0.862973846826 deg  0.000000000000 deg -0.862973846826 deg  0.100000000000 deg
+
+
+
+-------------------------------------------------------------
+Iteration =  12
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination  0.353089954151 deg  0.000000000000 deg  0.353089954151 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc   -0.862973846826 deg  0.000000000000 deg -0.862973846826 deg  0.100000000000 deg
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       -1.21103283409       -1.62438715178
+       -6.31011901014       -13.5558409498
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.028959790798   1.659273788304 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.004581320134 -24.325160636186 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN          0.028959790798   1.659273788304 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue -0.004581320134 -24.325160636186 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN            -8.446570828852 deg   1.659273788304 deg   -8.446570828852 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  4988.047202556998 sec -24.325160636186 sec -321.592797443003 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.001001064351 deg  0.000000000000 deg -0.001001064351 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.001929444649 deg  0.000000000000 deg  0.001929444649 deg  0.100000000000 deg
+
+
+
+--------------------------------------------------------
+
+<<< Targeting Finished >>>
+    [Goals met]
+
+
+--------------------------------------------------------
+
+---Done. (running one step of the differential corrector.)
+
+Params from single diff corr
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN            -8.446570828852 deg   1.659273788304 deg   -8.446570828852 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  4988.047202556998 sec -24.325160636186 sec -321.592797443003 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.001001064351 deg  0.000000000000 deg -0.001001064351 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.001929444649 deg  0.000000000000 deg  0.001929444649 deg  0.100000000000 deg
+
+
+
+----------------------------------------------
+Final Params from Homotopy Diff Corr
+
+Unscaled Controls:
+Name                                                             Current Value          Last Update      Total Correction
+Earth_Orbit_Insertion : InitialState.Keplerian.RAAN            -8.446570828852 deg   1.659273788304 deg   -8.446570828852 deg
+Earth_Parking_Orbit : StoppingConditions.Duration.TripValue  4988.047202556998 sec -24.325160636186 sec -321.592797443003 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                 Current Value             Desired          Difference           Tolerance
+Lunar_Approach : Delta_Declination -0.001001064351 deg  0.000000000000 deg -0.001001064351 deg  0.100000000000 deg
+Lunar_Approach : Delta_Right_Asc    0.001929444649 deg  0.000000000000 deg  0.001929444649 deg  0.100000000000 deg
+
+
+
+----------------------------------------------
+
+*********** Done Targeting************************
+
+End targeter profile Lunar_Targeting.Differential_Corrector
