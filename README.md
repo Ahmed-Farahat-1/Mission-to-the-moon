@@ -4,7 +4,7 @@
 
 **[Watch the full mission](https://github.com/Ahmed-Farahat-1/Mission-to-the-moon/releases/download/v1.0/01_STK_Multiview_Full_Mission.mp4)** · [Read the engineering report](reports/01_Main_Academic_Report.pdf) · [Download the numerical workbook](data/mission.xlsx) · [Browse the scenario](scenario/)
 
-A spacecraft leaves a 200 km Earth parking orbit, reaches the Moon in **4.101834 days**, and enters a **100 km polar lunar orbit**. The design objective was to capture the spacecraft with a nearly tangential impulse and keep its orbit within the specified altitude, eccentricity and inclination limits for 72 hours.
+This orbital mechanics course project at Beihang University (BUAA) examines a transfer from Earth to a polar lunar orbit. The spacecraft leaves a 200 km Earth parking orbit, reaches the Moon in **4.101834 days**, and enters a **100 km polar lunar orbit**. The design objective was to capture the spacecraft with a nearly tangential impulse and keep its orbit within the specified altitude, eccentricity and inclination limits for 72 hours.
 
 ## Flight sequence
 
@@ -29,9 +29,9 @@ A spacecraft leaves a 200 km Earth parking orbit, reaches the Moon in **4.101834
 
 ## What changed during targeting
 
-The two-body reference predicted a 4.977955-day flight. The numerical design added 8.656 m/s at injection and reached lunar periapsis about 21 hours earlier. The Moon’s motion and the desired arrival plane both influenced the selected departure geometry.
+A two-body Hohmann approximation used the vis-viva equation to estimate injection speed and the transfer ellipse’s half-period to predict a 4.977955-day flight. The numerical design added 8.656 m/s at injection and reached lunar periapsis about 21 hours earlier. The Moon’s motion and the desired arrival plane both influenced the selected departure geometry.
 
-An early STK Differential Corrector trial drove both angular errors below 0.002° while its endpoint fell below Earth’s surface. The corrected design used an external Python shooting solver with STK Astrogator propagation. It adjusted parking RAAN, coast duration and injection magnitude through a lunar waypoint, an incoming B-plane target and a periapsis target. The acceptance checks included surface clearance, capture energy and orbital stability.
+An early STK Differential Corrector trial drove both angular errors below 0.002° while its endpoint fell below Earth’s surface. The corrected design used an external differential shooting method with STK Astrogator propagating each trial. The solver adjusted parking RAAN, coast duration and injection magnitude through a lunar waypoint, an incoming B-plane target and a periapsis target. The acceptance checks included surface clearance, capture energy and orbital stability.
 
 | Transfer geometry | Targeting history |
 |---|---|
@@ -95,11 +95,8 @@ Select a thumbnail to open the MP4. The [video index](videos/) includes individu
 | [reports](reports/) | Public academic report and five engineering supplements |
 | [figures](figures/) | [Native STK screenshots](figures/stk/) and [scientific plots](figures/plots/) |
 | [data](data/) | [Workbook](data/mission.xlsx), [CSV exports](data/csv/), [trajectory](data/csv/trajectory.csv), [shooting history](data/csv/shooting.csv) and validation records |
-| [scripts](scripts/) | Original design, export and analysis routines adapted to the repository paths |
 | [videos](videos/) | Phase recordings and direct link to the [full mission release](https://github.com/Ahmed-Farahat-1/Mission-to-the-moon/releases/tag/v1.0) |
 | [assets](assets/) | Thumbnail images and animated preview |
-
-The STK automation scripts require the matching STK Python API and an active desktop session. Use a disposable working copy for scripts that change controls or write exports. The analysis scripts use NumPy, SciPy, pandas and Matplotlib.
 
 ## Author
 
